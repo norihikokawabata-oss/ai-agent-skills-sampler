@@ -1,5 +1,18 @@
 # Free Sampler — 3 Complete Agent Skills
 
+> **Three complete Agent Skills, free.** Not excerpts — the full procedure files:
+> **git-safe-ops** (a safety checklist for dangerous git operations), **document_proofreading**
+> (a verification gate for AI-drafted documents), and **tdd-cycle** (a TDD cycle with
+> completion conditions). Each was written after a real failure, and is revised every
+> time it fails again.
+>
+> These are 3 of the 16 skills in the **Agent Skills Playbook Bundle**
+> (Core ¥2,980 / Complete ¥4,980, 30-day money-back guarantee):
+> https://kawabata6.gumroad.com/l/ldfux
+> Free sampler on Gumroad: https://kawabata6.gumroad.com/l/rtapg
+>
+> If a skill here saves you from one bad push, a star helps the next person find it.
+
 Three complete skills from the **Agent Skills Playbook Bundle** (16 skills), free to use as-is. These are the full files, not excerpts.
 
 ## What's inside
